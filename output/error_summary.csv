@@ -1,0 +1,8 @@
+,windows,median_m,p90_m,max_m,<25 m (%),<100 m (%)
+A: strongest-ID (in-sample),1718.0,116.1,237.8,465.7,39.7,48.4
+A: strongest-ID (LOSO),1718.0,135.0,238.6,465.8,25.1,32.7
+B: weighted centroid (in-sample),1718.0,67.0,237.8,400.3,39.6,56.5
+B: weighted centroid (LOSO),1718.0,111.9,238.6,498.1,27.9,38.4
+Baseline: campaign centre,1718.0,246.3,410.8,544.8,8.0,8.0
+C: fingerprint kNN (time split),683.0,0.0,15.6,254.8,97.5,97.5
+C: fingerprint kNN (LOSO),1718.0,142.4,340.9,529.8,41.9,41.9
